@@ -1,0 +1,98 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-ivory: #F8F0E7;
+    --color-blush: #E8D5C4;
+    --color-burgundy: #762E43;
+    --color-burgundy-deep: #4E1B2B;
+    --color-champagne: #C6A58A;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+}
+
+.font-serif-romantic {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+.font-editorial {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+.font-handwritten {
+  font-family: 'Caveat', cursive;
+}
+
+/* Luxury Glassmorphism */
+.glass-card {
+  background: rgba(255, 248, 242, 0.72);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(198, 165, 138, 0.35);
+  box-shadow: 0 20px 40px -15px rgba(118, 46, 67, 0.08), 0 0 0 1px rgba(255, 255, 255, 0.6) inset;
+}
+
+.glass-card-hover {
+  transition: transform 300ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 300ms ease, border-color 300ms ease;
+}
+
+.glass-card-hover:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 28px 50px -15px rgba(118, 46, 67, 0.14), 0 0 0 1px rgba(255, 255, 255, 0.8) inset;
+  border-color: rgba(198, 165, 138, 0.6);
+}
+
+.glass-card-burgundy {
+  background: rgba(118, 46, 67, 0.85);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(198, 165, 138, 0.45);
+  box-shadow: 0 24px 50px -12px rgba(78, 27, 43, 0.35), 0 0 0 1px rgba(255, 255, 255, 0.15) inset;
+}
+
+.glass-pill {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(198, 165, 138, 0.3);
+}
+
+/* Soft shimmer keyframes */
+@keyframes shimmer {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(200%); }
+}
+
+.animate-shimmer {
+  animation: shimmer 2.8s infinite;
+}
+
+/* Subtle glowing pulse */
+@keyframes gentle-pulse {
+  0%, 100% { transform: scale(1); opacity: 0.9; }
+  50% { transform: scale(1.04); opacity: 1; }
+}
+
+.animate-gentle-pulse {
+  animation: gentle-pulse 4s ease-in-out infinite;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F8F0E7;
+}
+::-webkit-scrollbar-thumb {
+  background: #E8D5C4;
+  border-radius: 9999px;
+  border: 2px solid #F8F0E7;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #C6A58A;
+}
